@@ -699,6 +699,8 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
 <!-- Script -->
     <script>
       document.addEventListener("DOMContentLoaded", () => {
+        const navLinks = document.querySelectorAll("[data-target]");
+        const sections = document.querySelectorAll(".doc-section");
         let hoverTimer = null;
 
         function mostrarSeccion(link) {
@@ -726,9 +728,6 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
             e.preventDefault();
           });
         });
-
-        const navLinks = document.querySelectorAll("[data-target]");
-        const sections = document.querySelectorAll(".doc-section");
 
         navLinks.forEach((link) => {
           link.addEventListener("mouseenter", () => {
