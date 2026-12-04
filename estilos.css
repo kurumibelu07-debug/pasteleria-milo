@@ -447,3 +447,12 @@ body {
 .btn-primary:hover {
   opacity: 0.9;
 }
+
+/*submenú*/
+.menu-item:hover > .submenu {
+  max-height: 500px;
+}
+
+.menu-item:hover > .menu-link .arrow {
+  transform: rotate(90deg);
+}
