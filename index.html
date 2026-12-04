@@ -696,27 +696,55 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
         ></p>
       </div>
     </div>
-
-    <!-- Script -->
+<!-- Script -->
     <script>
       document.addEventListener("DOMContentLoaded", () => {
+        let hoverTimer = null;
+
+        function mostrarSeccion(link) {
+          const targetId = link.getAttribute("data-target");
+          if (!targetId) {
+            return;
+          }
+
+          document
+            .querySelectorAll(".menu-link, .submenu a")
+            .forEach((el) => el.classList.remove("active"));
+          link.classList.add("active");
+
+          sections.forEach((section) => {
+            section.classList.remove("active");
+
+            if (section.id === targetId) {
+              section.classList.add("active");
+            }
+          });
+        }
+
+        document.querySelectorAll(".has-submenu").forEach((dropdown) => {
+          dropdown.addEventListener("click", (e) => {
+            e.preventDefault();
+          });
+        });
+
         const navLinks = document.querySelectorAll("[data-target]");
         const sections = document.querySelectorAll(".doc-section");
+
         navLinks.forEach((link) => {
+          link.addEventListener("mouseenter", () => {
+            clearTimeout(hoverTimer);
+            hoverTimer = setTimeout(() => {
+              mostrarSeccion(link);
+            }, 120);
+          });
+
+          link.addEventListener("mouseleave", () => {
+            clearTimeout(hoverTimer);
+          });
+
           link.addEventListener("click", (e) => {
             e.preventDefault();
-            const targetId = link.getAttribute("data-target");
-            document
-              .querySelectorAll(".menu-link, .submenu a")
-              .forEach((el) => el.classList.remove("active"));
-            link.classList.add("active");
-            sections.forEach((section) => {
-              section.classList.remove("active");
-
-              if (section.id === targetId) {
-                section.classList.add("active");
-              }
-            });
+            mostrarSeccion(link);
           });
         });
 
@@ -754,6 +782,7 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
           }
         });
       });
+
       // CARRUSEL DEL MENÚ
       let menuActual = 1;
       const totalMenus = 2;
