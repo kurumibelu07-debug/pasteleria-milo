@@ -124,8 +124,6 @@
         <section id="sec-inicio" class="doc-section active">
 
           <div class="milo-portada">
-            <img src="img/logo.png" alt="Logo Pastelería Milo" class="milo-logo">
-
             <h1>Bienvenidos a Pastelería Milo</h1>
             <p>Un lugar para disfrutar de deliciosos pasteles, bollería y café.</p>
           </div>
@@ -134,87 +132,335 @@
             <h2>Nuestros productos</h2>
             <p>Conoce algunos de los productos que tenemos para ti.</p>
 
-            <div class="productos-grid">
+            <div class="productos-grid">  
 
               <div class="producto-card">
-                <img src="img/producto1.jpg" alt="Producto 1">
-                <h3>Nombre del producto</h3>
-                <p>Descripción breve del producto.</p>
-                <span class="precio">Bs. 0.00</span>
+                <img src="img/pastel1.jpeg" alt="Panquecito 1">
+                <h3>Variedad de panes dulces</h3>
+                <p>Panes horneados de textura suave y dorada, ideales para acompañar el desayuno o disfrutar con una taza de café.</p>
+                <span class="precio">Bs. 3,00</span>
+                <span class="stock">Stock: 21 unidades</span>
               </div>
 
               <div class="producto-card">
-                <img src="img/producto2.jpg" alt="Producto 2">
-                <h3>Nombre del producto</h3>
-                <p>Descripción breve del producto.</p>
-                <span class="precio">Bs. 0.00</span>
+                <img src="img/pastel2.jpeg" alt="Panquecito 2">
+                <h3>Tarta de crema</h3>
+                <p>Deliciosa base de masa horneada cubierta con una suave crema, perfecta para compartir en cualquier ocasión.</p>
+                <span class="precio">Bs. 8,00</span>
+                <span class="stock">Stock: 23 unidades</span>
               </div>
 
               <div class="producto-card">
-                <img src="img/producto3.jpg" alt="Producto 3">
-                <h3>Nombre del producto</h3>
-                <p>Descripción breve del producto.</p>
-                <span class="precio">Bs. 0.00</span>
+                <img src="img/pastel3.jpeg" alt="Panquecito 3">
+                <h3>Porciones de torta</h3>
+                <p>Suaves porciones de bizcocho con diferentes sabores y rellenos, ideales para disfrutar de un dulce momento.</p>
+                <span class="precio">Bs. 10,00</span>
+                <span class="stock">Stock: 30 unidades</span>
+              </div>
+
+              <div class="producto-card">
+                <img src="img/pastel4.jpeg" alt="Panquecito 4">
+                <h3>Bombas de crema y chocolate</h3>
+                <p>Deliciosas piezas de masa suave rellenas de crema y decoradas con cobertura de chocolate.</p>
+                <span class="precio">Bs. 5,00</span>
+                <span class="stock">Stock: 10 unidades</span>
+              </div>
+
+              <div class="producto-card">
+                <img src="img/pastel5.jpeg" alt="Panquecito 5">
+                <h3>Bollería surtida</h3>
+                <p>Selección de piezas de panadería horneadas, con una textura esponjosa y un delicioso acabado dorado.</p>
+                <span class="precio">Bs. 4,00</span>
+                <span class="stock">Stock: 15 unidades</span>
+              </div>
+
+              <div class="producto-card">
+                <img src="img/pastel6.jpeg" alt="Panquecito 6">
+                <h3>Torta de crema chantilly</h3>
+                <p>Bizcocho suave cubierto con una delicada decoración de crema, ideal para celebraciones y momentos especiales.</p>
+                <span class="precio">Bs. 30,00</span>
+                <span class="stock">Stock: 20 unidades</span>
+              </div>
+
+              <div class="producto-card">
+                <img src="img/pastel7.jpeg" alt="Panquecito 7">
+                <h3>Panecillos de queso</h3>
+                <p>Panecillos horneados de exterior dorado y textura suave, con un delicioso sabor a queso.</p>
+                <span class="precio">Bs. 5,00</span>
+                <span class="stock">Stock: 13 unidades</span>
+              </div>
+
+              <div class="producto-card">
+                <img src="img/pastel8.jpeg" alt="Panquecito 8">
+                <h3>Alfajores</h3>
+                <p>Delicadas masitas cubiertas de coco rallado y decoradas con un centro de dulce de leche</p>
+                <span class="precio">Bs. 3,00</span>
+                <span class="stock">Stock: 10 unidades</span>
+              </div>
+
+              <div class="producto-card">
+                <img src="img/pastel9.jpeg" alt="Panquecito 9">
+                <h3>Masitas de coco</h3>
+                <p>Pequeñas masitas dulces con una delicada cobertura de coco rallado, perfectas para acompañar el café.</p>
+                <span class="precio">Bs. 3,00</span>
+                <span class="stock">Stock: 12 unidades</span>
               </div>
 
             </div>
           </div>
 
-          <div class="card">
-            <h2>Nuestro menú</h2>
-            <p>Descubre nuestra variedad de productos y precios.</p>
+            <div class="card">
+              <h2 style="text-align: center;">Nuestro menú</h2>
+              <p style="text-align: center;">Descubre nuestra variedad de productos y precios.</p>
 
-            <div class="menu-carrusel">
-              <button class="menu-flecha" onclick="cambiarMenu(-1)">❮</button>
+              <div class="menu-carrusel">
+                <button class="menu-flecha" onclick="cambiarMenu(-1)">❮</button>
 
-              <img id="imagenMenu" src="img/menu1.jpg" alt="Menú de Pastelería Milo">
+                <img
+                  id="imagenMenu"
+                  src="img/menu1.jpeg"
+                  alt="Menú de Pastelería Milo"
+                />
 
-              <button class="menu-flecha" onclick="cambiarMenu(1)">❯</button>
+                <button class="menu-flecha" onclick="cambiarMenu(1)">❯</button>
+              </div>
+
+              <p id="contadorMenu">1 / 6</p>
             </div>
-
-            <p id="contadorMenu">1 / 2</p>
-          </div>
 
         </section>
-
-        <!-- Portada -->
+          <!-- Portada -->
         <section id="sec-portada" class="doc-section">
           <div class="section-header">
             <h1>Portada</h1>
           </div>
-          <div class="card" style="text-align: center">
-            <h2>Sistema de Información para Pastelería Milo</h2>
-            <p style="margin-top: 10px">
-              <strong>Tema:</strong> Automatización y Control de Pedidos
-            </p>
-            <p><strong>Integrantes:</strong></p>
-            <p>Estu. Juan Pablo Camacho Flores CI: 12862284</p>
-            <p>Estu. Joel David Arratia Mendizabal CI: 6986901</p>
-            <p>Estu. Belinda Aracely Flores Choque CI: 12668176</p>
-            <p>Estu. Brenda Beatriz Arcani Quispe CI: 13927567</p>
-            <p>Estu. Yessica Belinda Leon Limachi CI: 8329058</p>
-          </div>
+          <div class="portada-universitaria">
+            <div class="portada-imagen">
+              <img src="img/Informatica1.png" alt="Facultad">
+              <div class="portada-overlay">
+                <h2>UNIVERSIDAD MAYOR DE SAN ANDRÉS</h2>
+                <p>Facultad de Ciencias Puras y Naturales</p>
+              </div>
+            </div>
+            <div class="portada-contenido">
+              <p class="portada-carrera">CARRERA DE INFORMÁTICA</p>
+              <div class="portada-linea"></div>
+              <h1>SISTEMA DE INFORMACIÓN PARA PASTELERÍA MILO</h1>
+              <h3>ANÁLISIS Y DISEÑO DE SISTEMAS</h3>
+              <h3>INF - 241 </h3>
+              <div class="portada-datos">
+                <h3>INTEGRANTES</h3>
+                  <div class="integrantes-grid">
+                    <p>Juan Pablo Camacho Flores <span>CI: 12862284</span></p>
+                    <p>Joel David Arratia Mendizabal <span>CI: 6986901</span></p>
+                    <p>Belinda Aracely Flores Choque <span>CI: 12668176</span></p>
+                    <p>Brenda Beatriz Arcani Quispe <span>CI: 13927567</span></p>
+                    <p>Yessica Belinda Leon Limachi <span>CI: 8329058</span></p>
+                  </div>
+              </div>
+
+                <div class="portada-pie">
+                  <p>LA PAZ - BOLIVIA</p>
+                  <p>GESTIÓN 2026</p>
+                </div>
+              </div>
+
+            </div>
         </section>
 
-        <!-- Introduccion -->
+        <!-- Introducción -->
         <section id="sec-introduccion" class="doc-section">
           <div class="section-header">
             <h1>Introducción y Antecedentes</h1>
           </div>
+
           <div class="card">
             <h2>Introducción</h2>
-            <p>La transformación digital y la automatización de procesos operativos pueden contribuir a mejorar la organización y el funcionamiento de las micro y pequeñas empresas. En el sector de cafeterías y pastelerías, la organización de las ventas, la disponibilidad de información sobre los productos y la atención al cliente son aspectos relevantes para el desarrollo del negocio.
-El presente informe expone el proceso de análisis y diseño orientado al desarrollo de un Sistema de Gestión de Pedidos y Clientes adaptado a las necesidades de una cafetería y pastelería con tres meses de funcionamiento. A partir de la información recopilada mediante un cuestionario de 35 preguntas, se busca identificar la situación actual del establecimiento y definir una propuesta de sistema que facilite el registro de ventas, la consulta de productos y la organización de la información relacionada con pedidos y clientes.
-</p>
+
+          <div class="texto-introduccion">
+            <p>
+              En la actualidad, la incorporación de herramientas
+              tecnológicas permite mejorar la organización y administración
+              de las pequeñas empresas, facilitando el manejo de información,
+              la atención al cliente y el control de sus actividades
+              comerciales. En el sector de cafeterías y pastelerías,
+              disponer de información actualizada sobre ventas, productos,
+              inventario y pedidos resulta fundamental para el funcionamiento
+              del negocio.
+            </p>
+
+            <p>
+              El presente proyecto tiene como finalidad realizar el análisis
+              y diseño de un Sistema de Información para Pastelería Milo,
+              orientado a la automatización y control de pedidos, ventas e
+              inventario. Para conocer el funcionamiento del establecimiento
+              y sus necesidades, se realizaron dos rondas de entrevistas,
+              mediante las cuales se recopiló información sobre sus
+              actividades diarias, procedimientos actuales, dificultades
+              y expectativas respecto a la implementación de un sistema.
+            </p>
+
+            <p>
+              A partir de la información obtenida, se propone el diseño de
+              un sistema sencillo y accesible desde dispositivos móviles,
+              que permita registrar las ventas, controlar la disponibilidad
+              y reposición de productos, administrar pedidos y consultar
+              reportes. Asimismo, se contempla la incorporación de un menú
+              digital mediante código QR y herramientas que contribuyan
+              a mejorar la visibilidad del establecimiento en redes sociales.
+            </p>
           </div>
-          <div class="card">
-            <h2>Antecedentes</h2>
-            <p>Actualmente, las actividades del negocio comprenden la recepción de los productos destinados a la venta, la atención a los clientes y la supervisión de los insumos necesarios para su funcionamiento. Para organizar estas actividades, se verifica la disponibilidad de los productos recibidos y se procura que no falten los insumos necesarios.</p>
-            <p><strong>Gestión de ventas e ingresos y egresos:</strong>las ventas se registran diariamente en un libro físico. En el mismo se lleva el control de los ingresos y egresos del negocio.</p>
-            <p><strong>Control de productos e inventario: </strong>los productos disponibles se registran diariamente mediante una lista y fotografías. Una vez por semana se identifican las necesidades de reposición y se realizan las compras correspondientes.</p>
-            <p><strong>Registro de gastos: </strong>los gastos se anotan diariamente, mientras que la planificación de las compras se realiza semanalmente.</p>
+        </div>
+
+        <div class="card">
+          <h2>Antecedentes</h2>
+
+          <div class="antecedentes-resumen">
+            <div class="antecedente-icono">M</div>
+            <div>
+              <h3>Pastelería Milo</h3>
+              <p>
+                Es un establecimiento dedicado a la actividad de cafetería
+                y pastelería, con aproximadamente tres meses de
+                funcionamiento al momento de realizar las entrevistas.
+                Sus actividades principales comprenden la venta de
+                bollería, pasteles y café.
+              </p>
+            </div>
           </div>
-        </section>
+
+          <h3 class="subtitulo-antecedentes">
+            Organización y funcionamiento actual
+          </h3>
+
+          <div class="antecedentes-grid">
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">01</span>
+              <h3>Personal y actividades</h3>
+              <p>
+                El establecimiento cuenta con dos personas distribuidas
+                en diferentes jornadas: una trabaja de lunes a viernes
+                y otra durante los fines de semana. Sus actividades
+                incluyen la atención al cliente, venta de productos
+                y recepción de bollería y pasteles.
+              </p>
+            </div>
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">02</span>
+              <h3>Registro de ventas</h3>
+              <p>
+                Las ventas se registran diariamente en un libro físico.
+                Este procedimiento también permite llevar el control
+                de los ingresos y egresos. Sin embargo, el registro
+                manual es considerado una de las actividades más lentas.
+              </p>
+            </div>
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">03</span>
+              <h3>Control de productos</h3>
+              <p>
+                Los productos disponibles se registran diariamente
+                mediante listas y fotografías. Además, se revisan
+                semanalmente las necesidades de inventario para
+                determinar qué productos e insumos deben reponerse.
+              </p>
+            </div>
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">04</span>
+              <h3>Compras y gastos</h3>
+              <p>
+                Las necesidades de compra se identifican semanalmente
+                y las adquisiciones se realizan de acuerdo con ellas.
+                Por otra parte, los gastos se registran diariamente
+                de manera manual.
+              </p>
+            </div>
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">05</span>
+              <h3>Gestión de pedidos</h3>
+              <p>
+                Se contempla la recepción de pedidos con dos días
+                de anticipación. Los clientes pueden solicitar
+                modificaciones o cancelaciones hasta un día antes
+                y se requiere un adelanto equivalente al 50 % del
+                importe del pedido.
+              </p>
+            </div>
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">06</span>
+              <h3>Manejo de información</h3>
+              <p>
+                Actualmente, la información se administra mediante
+                registros manuales en un libro físico. Se han presentado
+                pérdidas de información y errores en los registros,
+                lo que dificulta la organización y consulta de los datos.
+              </p>
+            </div>
+
+          </div>
+
+          <h3 class="subtitulo-antecedentes">
+            Necesidades identificadas
+          </h3>
+
+          <div class="antecedentes-grid">
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">07</span>
+              <h3>Menú digital</h3>
+              <p>
+                Se identificó la necesidad de contar con un menú virtual
+                accesible mediante código QR, que muestre fotografías,
+                descripciones, precios y disponibilidad de los productos,
+                evitando que los clientes tengan que consultar cada precio
+                directamente al personal.
+              </p>
+            </div>
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">08</span>
+              <h3>Control y reportes</h3>
+              <p>
+                Se requiere un sistema que permita consultar los registros
+                desde cualquier lugar, controlar las ventas, compras,
+                gastos e inventario, calcular automáticamente las ganancias
+                y obtener reportes digitales para evaluar el funcionamiento
+                y la viabilidad del negocio.
+              </p>
+            </div>
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">09</span>
+              <h3>Seguridad y acceso</h3>
+              <p>
+                El sistema estará destinado al propietario y al encargado
+                de ventas. Se considera necesario utilizar usuarios y
+                contraseñas, permitir su recuperación y restringir el
+                acceso a información confidencial, especialmente
+                los registros diarios.
+              </p>
+            </div>
+
+            <div class="antecedente-item">
+              <span class="antecedente-numero">10</span>
+              <h3>Visibilidad en redes sociales</h3>
+              <p>
+                Una de las necesidades identificadas es mejorar la
+                presencia del establecimiento en redes sociales,
+                con el propósito de atraer nuevos clientes y dar
+                a conocer los productos que ofrece Pastelería Milo.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
 
         <!-- Problema -->
         <section id="sec-problema" class="doc-section">
@@ -239,188 +485,467 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
           </div>
         </section>
 
-        <!-- Objetivos -->
+<!-- Objetivos -->
         <section id="sec-objetivos" class="doc-section">
           <div class="section-header">
             <h1>Propósito del Estudio</h1>
           </div>
+
           <div class="card">
             <h2>Objetivo General</h2>
-            <p>Diseñar y desarrollar un Sistema de Gestión de Pedidos y Clientes para la cafetería y pastelería, aplicando técnicas de análisis y diseño de sistemas, con el fin de organizar la información del negocio, facilitar la gestión de ventas y mejorar la consulta de productos y precios.</p>
+
+            <div class="objetivo-general">
+              <div class="objetivo-icono">★</div>
+              <div>
+                <h3>Objetivo principal del proyecto</h3>
+                <p>
+                  Diseñar un Sistema de Información para Pastelería Milo,
+                  aplicando técnicas de análisis y diseño de sistemas,
+                  con el propósito de optimizar la gestión de ventas,
+                  pedidos e inventario, facilitar el registro y consulta
+                  de información, y mejorar la atención al cliente mediante
+                  un menú digital accesible desde dispositivos móviles.
+                </p>
+              </div>
+            </div>
           </div>
+
           <div class="card">
             <h2>Objetivos Específicos</h2>
-            <p>- Identificar y documentar las necesidades operativas del negocio mediante el análisis del cuestionario aplicado.</p>
-            <p>- Definir los requerimientos funcionales y no funcionales del sistema de acuerdo con las necesidades identificadas.</p>
-            <p>- Diseñar las interfaces para la consulta del catálogo y la gestión de ventas, inventario, pedidos y clientes.</p>
-            <p>- Proponer una estructura de datos que permita organizar la información de productos, ventas, inventario, pedidos y clientes, de acuerdo con el alcance acordado.</p>
-            <p>- Validar el funcionamiento y la facilidad de uso del sistema mediante pruebas con el personal del establecimiento.</p>
+
+            <p class="objetivos-descripcion">
+              Para alcanzar el objetivo general, se establecen los
+              siguientes objetivos específicos:
+            </p>
+
+            <div class="objetivos-grid">
+
+              <div class="objetivo-item">
+                <span class="objetivo-numero">01</span>
+                <h3>Identificar necesidades</h3>
+                <p>
+                  Analizar el funcionamiento actual de Pastelería Milo
+                  mediante las entrevistas realizadas, identificando
+                  sus procesos, dificultades y necesidades operativas.
+                </p>
+              </div>
+
+              <div class="objetivo-item">
+                <span class="objetivo-numero">02</span>
+                <h3>Definir requerimientos</h3>
+                <p>
+                  Establecer los requerimientos funcionales y no
+                  funcionales del sistema, tomando en cuenta las
+                  necesidades del propietario y del encargado de ventas.
+                </p>
+              </div>
+
+              <div class="objetivo-item">
+                <span class="objetivo-numero">03</span>
+                <h3>Diseñar interfaces</h3>
+                <p>
+                  Proponer interfaces sencillas y accesibles desde
+                  dispositivos móviles para facilitar el registro
+                  de ventas, la gestión de pedidos y la consulta
+                  del menú digital.
+                </p>
+              </div>
+
+              <div class="objetivo-item">
+                <span class="objetivo-numero">04</span>
+                <h3>Organizar la información</h3>
+                <p>
+                  Diseñar una estructura de datos que permita
+                  administrar productos, clientes, ventas, pedidos,
+                  compras, gastos e inventario de manera organizada.
+                </p>
+              </div>
+
+              <div class="objetivo-item">
+                <span class="objetivo-numero">05</span>
+                <h3>Establecer mecanismos de control</h3>
+                <p>
+                  Definir mecanismos para controlar las existencias,
+                  identificar necesidades de reposición, registrar
+                  operaciones y generar reportes digitales que
+                  faciliten la administración del negocio.
+                </p>
+              </div>
+
+              <div class="objetivo-item">
+                <span class="objetivo-numero">06</span>
+                <h3>Mejorar la consulta de productos</h3>
+                <p>
+                  Plantear un menú digital mediante código QR que
+                  permita a los clientes visualizar fotografías,
+                  descripciones, precios y disponibilidad de
+                  los productos ofrecidos.
+                </p>
+              </div>
+
+              <div class="objetivo-item">
+                <span class="objetivo-numero">07</span>
+                <h3>Validar la propuesta</h3>
+                <p>
+                  Evaluar la organización y facilidad de uso de
+                  la propuesta del sistema mediante revisiones
+                  y pruebas con el personal del establecimiento,
+                  de acuerdo con el alcance del proyecto.
+                </p>
+              </div>
+
+            </div>
           </div>
         </section>
 
-        <!-- Metodologia -->
 
+        <!-- Metodología -->
         <section id="sec-metodologia" class="doc-section">
           <div class="section-header">
             <h1>Metodología de Investigación</h1>
           </div>
-          <div class="card">
+
+          <div class="card metodologia-intro">
             <h2>Métodos y Alcances</h2>
-          <p><strong>Cuestionario:</strong> Se realizaron dos entrevistas a la administradora de Pastelería Milo, con un total de 34 preguntas. La primera entrevista permitió identificar los procesos actuales y las necesidades generales del negocio, mientras que la segunda permitió obtener información más específica sobre el funcionamiento y las características deseadas del sistema.</p>
+            <p>
+              <strong>Cuestionario:</strong> Se realizaron dos entrevistas a la
+              administradora de Pastelería Milo. La primera entrevista permitió
+              identificar los procesos actuales y las necesidades generales del
+              negocio, mientras que la segunda permitió obtener información más
+              específica sobre el funcionamiento y las características deseadas
+              del sistema.
+            </p>
+            <p class="total-preguntas">
+              <strong>Contenido:</strong> 30 preguntas generales y 19 preguntas
+              complementarias.
+            </p>
+          </div>
 
-          <h3>1. Información general del negocio</h3>
-          <ol>
-            <li><strong>¿Cuál es la actividad principal del negocio?</strong>
-              <p>Cafetería y pastelería.</p>
-            </li>
-            <li><strong>¿Cuánto tiempo lleva funcionando?</strong>
-              <p>3 meses.</p>
-            </li>
-            <li><strong>¿Cuántas personas trabajan aquí?</strong>
-              <p>Una persona de lunes a viernes y otra los fines de semana.</p>
-            </li>
-          </ol>
-
-          <h3>2. Procesos actuales</h3>
-          <ol start="4">
-            <li><strong>¿Cómo registran actualmente sus ventas?</strong>
-              <p>Cada venta se registra diariamente en un libro físico.</p>
-            </li>
-            <li><strong>¿Cómo controlan sus productos o inventario?</strong>
-              <p>Mediante listas y fotografías diarias, realizando una revisión semanal para identificar los productos que necesitan reposición.</p>
-            </li>
-            <li><strong>¿Cómo registran las compras y los gastos?</strong>
-              <p>Las compras se realizan semanalmente y los gastos se registran diariamente.</p>
-            </li>
-          </ol>
-
-          <h3>3. Identificación de necesidades</h3>
-          <ol start="7">
-            <li><strong>¿Qué proceso del negocio les gustaría mejorar?</strong>
-              <p>La visibilidad del negocio en redes sociales y la implementación de un menú virtual.</p>
-            </li>
-            <li><strong>¿Qué información necesitan consultar con mayor frecuencia?</strong>
-              <p>La cantidad disponible de productos y la reposición de bollería y pastelería.</p>
-            </li>
-            <li><strong>¿Qué tareas les gustaría automatizar?</strong>
-              <p>Los registros diarios de ventas y la implementación de un menú virtual.</p>
-            </li>
-          </ol>
-
-          <h3>4. Características deseadas del sistema</h3>
-          <ol start="10">
-            <li><strong>¿Qué funciones les gustaría que tuviera el sistema?</strong>
-              <p>Un menú digital accesible mediante código QR y un sistema móvil para registrar ventas e inventario.</p>
-            </li>
-            <li><strong>¿Quiénes utilizarían el sistema?</strong>
-              <p>El propietario y el encargado de ventas.</p>
-            </li>
-            <li><strong>¿Les gustaría consultar la información desde una computadora o un celular?</strong>
-              <p>Principalmente desde un teléfono celular.</p>
-            </li>
-          </ol>
-
-          <h3>5. Preguntas finales</h3>
-          <ol start="13">
-            <li><strong>¿Qué beneficios esperan obtener con un nuevo sistema?</strong>
-              <p>Consultar los registros desde cualquier lugar, controlar las necesidades de inventario y permitir que los clientes revisen el menú y sus precios sin acudir al establecimiento.</p>
-            </li>
-            <li><strong>¿Estarían dispuestos a probar un sistema desarrollado para el negocio?</strong>
-              <p>Sí.</p>
-            </li>
-            <li><strong>¿Hay alguna otra necesidad o problema que consideran importante resolver?</strong>
-              <p>Mejorar la visibilidad del negocio en redes sociales para atraer nuevos clientes.</p>
-            </li>
-          </ol>
-
-          <h2>Segunda entrevista – Preguntas complementarias</h2>
-          <h3>6. Registro y control de ventas</h3>
-          <ol start="16">
-            <li><strong>¿Qué datos específicos desea registrar de cada venta?</strong>
-              <p>Todos los datos mencionados: producto, cantidad, precio, fecha, hora y empleado responsable.</p>
-            </li>
-            <li><strong>¿Una venta puede incluir varios productos diferentes en un mismo registro?</strong>
-              <p>Sí.</p>
-            </li>
-            <li><strong>¿El sistema permitirá registrar varias unidades del mismo producto en una venta?</strong>
-              <p>Sí.</p>
-            </li>
-            <li><strong>¿Necesita poder buscar ventas anteriores por fecha, producto o número de venta?</strong>
-              <p>Sí.</p>
-            </li>
-          </ol>
-
-          <h3>7. Control de productos e inventario</h3>
-          <ol start="20">
-            <li><strong>¿Cada producto tendrá una cantidad mínima establecida para que el sistema indique cuándo necesita reposición?</strong>
-              <p>Sí.</p>
-            </li>
-            <li><strong>¿Necesita diferenciar los productos disponibles para la venta de aquellos que están agotados?</strong>
-              <p>Sí.</p>
-            </li>
-            <li><strong>¿Los precios de los productos pueden cambiar?</strong>
-              <p>Sí.</p>
-            </li>
-          </ol>
-
-          <h3>8. Gestión de pedidos y clientes</h3>
-          <ol start="23">
-            <li><strong>¿Qué datos del cliente necesita guardar para registrar un pedido?</strong>
-              <p>Número de celular, fecha y hora.</p>
-            </li>
-            <li><strong>¿Con cuánta anticipación podrán realizar los clientes sus pedidos?</strong>
-              <p>Con dos días de anticipación.</p>
-            </li>
-            <li><strong>¿El sistema debe permitir modificar o cancelar un pedido después de haber sido registrado? ¿Hasta qué momento?</strong>
-              <p>Sí, hasta un día antes de la fecha del pedido.</p>
-            </li>
-            <li><strong>¿Necesita registrar adelantos o pagos parciales para los pedidos?</strong>
-              <p>Sí, se solicitará un adelanto del 50%.</p>
-            </li>
-          </ol>
-
-          <h3>9. Compras y reposición</h3>
-          <ol start="27">
-            <li><strong>¿Necesita consultar un historial de compras para comparar los gastos de diferentes semanas?</strong>
-              <p>Sí.</p>
-            </li>
-            <li><strong>¿Quién será responsable de registrar las compras y confirmar la recepción de los productos?</strong>
-              <p>El administrador.</p>
-            </li>
-          </ol>
-
-          <h3>10. Usuarios y seguridad</h3>
-          <ol start="29">
-            <li><strong>¿Necesita que el sistema registre qué usuario realizó cada venta, modificación o eliminación?</strong>
-              <p>La confianza.</p>
-            </li>
-            <li><strong>¿Desea que el sistema permita cambiar contraseñas y recuperar el acceso cuando se olviden?</strong>
-              <p>Sí.</p>
-            </li>
-          </ol>
-
-          <h3>11. Reportes y consultas</h3>
-          <ol start="31">
-            <li><strong>¿Qué reportes necesita consultar: ventas diarias, semanales, mensuales, gastos, compras o inventario?</strong>
-              <p>Todos los reportes mencionados.</p>
-            </li>
-            <li><strong>¿Desea que el sistema calcule automáticamente las ganancias a partir de las ventas y los gastos registrados?</strong>
-              <p>Sí.</p>
-            </li>
-            <li><strong>¿Necesita descargar o imprimir los reportes para conservarlos?</strong>
-              <p>Prefiere conservarlos en formato digital.</p>
-            </li>
-          </ol>
-
-          <h3>12. Menú digital y acceso desde celular</h3>
-          <ol start="34">
-            <li><strong>¿Desea que el menú digital muestre fotografías, descripciones, precios y disponibilidad de cada producto?</strong>
-              <p>Sí.</p>
-            </li>
-          </ol>
+          <!-- PRIMERA ENTREVISTA -->
+          <div class="card entrevista-card">
+            <div class="entrevista-encabezado">
+              <span class="entrevista-numero">ENTREVISTA 01</span>
+              <h2>Primera entrevista – Pastelería Milo</h2>
+              <p>
+                Conocer el funcionamiento del negocio, identificar sus procesos
+                actuales, reconocer sus principales dificultades y determinar
+                las necesidades de un futuro sistema de información.
+              </p>
             </div>
-        </section>
 
+            <h3>1. Información general del negocio</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>1. ¿Cuál es la actividad principal del negocio?</strong>
+                <p>Cafetería y pastelería.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>2. ¿Cuánto tiempo lleva funcionando?</strong>
+                <p>Aproximadamente tres meses.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>3. ¿Cuántas personas trabajan aquí?</strong>
+                <p>Una persona de lunes a viernes y otra durante los fines de semana.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>4. ¿Qué actividades realizan diariamente?</strong>
+                <p>Venta de bollería, pasteles y café.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>5. ¿Quién se encarga de administrar el negocio?</strong>
+                <p>No se especificó el nombre de la persona encargada.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>6. ¿Cómo organizan actualmente sus actividades?</strong>
+                <p>Se reciben los pasteles y la bollería destinados a la venta, y se verifica que no falten los insumos necesarios.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>7. ¿Qué problemas se presentan con mayor frecuencia?</strong>
+                <p>No se cuenta con un menú digital que permita a los clientes visualizar los productos disponibles y sus respectivos precios.</p>
+              </div>
+
+            </div>
+
+            <h3>2. Procesos actuales</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>8. ¿Cómo registran actualmente sus ventas?</strong>
+                <p>Cada venta se registra diariamente en un libro físico.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>9. ¿Cómo controlan sus productos o inventario?</strong>
+                <p>Se registra diariamente la disponibilidad de productos mediante listas y fotografías. Una vez por semana se identifican los productos e insumos que necesitan reposición.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>10. ¿Cómo registran las compras y los gastos?</strong>
+                <p>Las necesidades y compras se organizan semanalmente, mientras que los gastos se registran diariamente.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>11. ¿Cómo controlan los ingresos y egresos de dinero?</strong>
+                <p>Las ventas se anotan diariamente en un libro físico para controlar los ingresos. Los egresos también se registran en el mismo libro.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>12. ¿Utilizan cuadernos, hojas de cálculo o algún programa informático?</strong>
+                <p>Actualmente, el registro se realiza de forma manual mediante un libro físico.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>13. ¿Cuánto tiempo les toma realizar estas tareas?</strong>
+                <p>Aproximadamente diez minutos, debido a que la cafetería es relativamente nueva.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>14. ¿Alguna vez han perdido información o cometido errores en los registros?</strong>
+                <p>Sí, se han presentado pérdidas de información y errores en los registros.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>15. ¿Qué actividad consideran más complicada o lenta?</strong>
+                <p>El registro de cada venta.</p>
+              </div>
+
+            </div>
+
+            <h3>3. Identificación de necesidades</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>16. ¿Qué proceso del negocio les gustaría mejorar?</strong>
+                <p>Mejorar la visibilidad del negocio en redes sociales y contar con un menú virtual.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>17. ¿Qué dificultades tienen con su forma actual de trabajar?</strong>
+                <p>No se da prioridad suficiente a la visibilidad en redes sociales para atraer la atención de futuros clientes.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>18. ¿Qué información necesitan consultar con mayor frecuencia?</strong>
+                <p>La reposición de productos de bollería y pastelería.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>19. ¿Les resulta difícil encontrar registros antiguos?</strong>
+                <p>Por el momento, no.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>20. ¿Qué tareas les gustaría automatizar?</strong>
+                <p>Los registros diarios y la implementación de un menú virtual.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>21. ¿Qué errores se podrían evitar con un sistema informático?</strong>
+                <p>Se evitaría que los clientes tengan que consultar individualmente los precios de todos los productos y se facilitarían los registros diarios.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>22. ¿Han pensado anteriormente en implementar un sistema?</strong>
+                <p>No, todavía no.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>23. ¿Qué consecuencias tienen los problemas actuales para el negocio?</strong>
+                <p>La demora en los registros debido a que se realizan manualmente y las consultas frecuentes de los clientes sobre los productos y sus precios.</p>
+              </div>
+
+            </div>
+
+            <h3>4. Características deseadas del sistema</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>24. ¿Qué funciones les gustaría que tuviera el sistema?</strong>
+                <p>Un menú accesible mediante código QR y un sistema compatible con teléfonos móviles para registrar las ventas y controlar el inventario y la reposición de bollería y pasteles.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>25. ¿Quiénes utilizarían el sistema?</strong>
+                <p>El propietario, para realizar el control del negocio, y el encargado de ventas.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>26. ¿Qué información necesitarían registrar?</strong>
+                <p>Las ventas diarias, la reposición y baja de bollería y pasteles, la información del menú virtual y la visibilidad de los productos en redes sociales.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>27. ¿Qué reportes les gustaría obtener?</strong>
+                <p>Reportes de los registros mencionados anteriormente, para llevar un control y evaluar la viabilidad del negocio.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>28. ¿Necesitarían controlar usuarios y contraseñas?</strong>
+                <p>Sí.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>29. ¿Les gustaría consultar la información desde una computadora o un celular?</strong>
+                <p>Principalmente desde un teléfono celular.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>30. ¿Qué información consideran confidencial y debería tener acceso restringido?</strong>
+                <p>Los registros diarios del negocio.</p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- SEGUNDA ENTREVISTA -->
+          <div class="card entrevista-card">
+            <div class="entrevista-encabezado">
+              <span class="entrevista-numero">ENTREVISTA 02</span>
+              <h2>Segunda entrevista – Preguntas complementarias</h2>
+              <p>
+                Profundizar en los requerimientos específicos relacionados con
+                las ventas, inventario, pedidos, compras, seguridad y reportes.
+              </p>
+            </div>
+
+            <h3>6. Registro y control de ventas</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>31. ¿Qué datos específicos desea registrar de cada venta?</strong>
+                <p>Todos los datos mencionados: producto, cantidad, precio, fecha, hora y empleado responsable.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>32. ¿Una venta puede incluir varios productos diferentes en un mismo registro?</strong>
+                <p>Sí.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>33. ¿El sistema permitirá registrar varias unidades del mismo producto en una venta?</strong>
+                <p>Sí.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>34. ¿Necesita poder buscar ventas anteriores por fecha, producto o número de venta?</strong>
+                <p>Sí.</p>
+              </div>
+
+            </div>
+
+            <h3>7. Control de productos e inventario</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>35. ¿Cada producto tendrá una cantidad mínima establecida para que el sistema indique cuándo necesita reposición?</strong>
+                <p>Sí.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>36. ¿Necesita diferenciar los productos disponibles para la venta de aquellos que están agotados?</strong>
+                <p>Sí.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>37. ¿Los precios de los productos pueden cambiar?</strong>
+                <p>Sí.</p>
+              </div>
+
+            </div>
+
+            <h3>8. Gestión de pedidos y clientes</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>38. ¿Qué datos del cliente necesita guardar para registrar un pedido?</strong>
+                <p>Número de celular, fecha y hora.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>39. ¿Con cuánta anticipación podrán realizar los clientes sus pedidos?</strong>
+                <p>Con dos días de anticipación.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>40. ¿El sistema debe permitir modificar o cancelar un pedido después de haber sido registrado? ¿Hasta qué momento?</strong>
+                <p>Sí, hasta un día antes de la fecha del pedido.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>41. ¿Necesita registrar adelantos o pagos parciales para los pedidos?</strong>
+                <p>Sí, se solicitará un adelanto del 50%.</p>
+              </div>
+
+            </div>
+
+            <h3>9. Compras y reposición</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>42. ¿Necesita consultar un historial de compras para comparar los gastos de diferentes semanas?</strong>
+                <p>Sí.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>43. ¿Quién será responsable de registrar las compras y confirmar la recepción de los productos?</strong>
+                <p>El administrador.</p>
+              </div>
+
+            </div>
+
+            <h3>10. Usuarios y seguridad</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>44. ¿Necesita que el sistema registre qué usuario realizó cada venta, modificación o eliminación?</strong>
+                <p>La confianza.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>45. ¿Desea que el sistema permita cambiar contraseñas y recuperar el acceso cuando se olviden?</strong>
+                <p>Sí.</p>
+              </div>
+
+            </div>
+
+            <h3>11. Reportes y consultas</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>46. ¿Qué reportes necesita consultar: ventas diarias, semanales, mensuales, gastos, compras o inventario?</strong>
+                <p>Todos los reportes mencionados.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>47. ¿Desea que el sistema calcule automáticamente las ganancias a partir de las ventas y los gastos registrados?</strong>
+                <p>Sí.</p>
+              </div>
+
+              <div class="pregunta-item">
+                <strong>48. ¿Necesita descargar o imprimir los reportes para conservarlos?</strong>
+                <p>Prefiere conservarlos en formato digital.</p>
+              </div>
+
+            </div>
+
+            <h3>12. Menú digital y acceso desde celular</h3>
+            <div class="preguntas-grid">
+
+              <div class="pregunta-item">
+                <strong>49. ¿Desea que el menú digital muestre fotografías, descripciones, precios y disponibilidad de cada producto?</strong>
+                <p>Sí.</p>
+              </div>
+
+            </div>
+          </div>
+        </section>
 
         <!-- Planificacion -->
         <section id="sec-planificacion" class="doc-section">
@@ -493,105 +1018,211 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
           </div>
         </section>
 
-        <!-- Diccionario de Datos -->
+
+<!-- Diccionario de Datos -->
         <section id="sec-diccionario" class="doc-section">
+
           <div class="section-header">
             <h1>Diccionario de Datos</h1>
           </div>
-          <div class="card">
+
+          <div class="card diccionario-intro">
             <h2>Estructura de Datos</h2>
-              <p>
-                El sistema de gestión de pastelería contará con una estructura
-                de datos organizada para almacenar y administrar la información
-                de los clientes, productos, pedidos, ventas, pagos, inventario,
-                compras, facturación y caja.
-              </p>
-            <h3>Diccionario de Datos</h3>
-            <table>
-              <thead>
-                <tr>
-                  <th>Entidad</th>
-                  <th>Descripción</th>
-                  <th>Datos principales</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Cliente</td>
-                  <td>Almacena información de los clientes.</td>
-                  <td>ID, nombre, teléfono, correo.</td>
-                </tr>
-                <tr>
-                  <td>Producto</td>
-                  <td>Registra los productos disponibles para la venta.</td>
-                  <td>ID, nombre, descripción, precio, categoría, estado.</td>
-                </tr>
-                <tr>
-                  <td>Pedido</td>
-                  <td>Registra los pedidos realizados por los clientes.</td>
-                  <td>ID, cliente, fecha, estado, total.</td>
-                </tr>
-                <tr>
-                  <td>Detalle del Pedido</td>
-                  <td>Almacena los productos incluidos en cada pedido.</td>
-                  <td>ID, pedido, producto, cantidad, subtotal.</td>
-                </tr>
-                <tr>
-                  <td>Venta</td>
-                  <td>Registra las ventas realizadas diariamente.</td>
-                  <td>ID, usuario, fecha, total.</td>
-                </tr>
-                <tr>
-                  <td>Pago</td>
-                  <td>Almacena la información de los pagos realizados.</td>
-                  <td>ID, venta, método de pago, monto, estado.</td>
-                </tr>
-                <tr>
-                  <td>Inventario</td>
-                  <td>Controla las cantidades disponibles de los productos.</td>
-                  <td>ID, producto, cantidad disponible, stock mínimo.</td>
-                </tr>
-                <tr>
-                  <td>Movimiento de Inventario</td>
-                  <td>Registra las entradas y salidas de productos.</td>
-                  <td>ID, producto, tipo, cantidad, fecha.</td>
-                </tr>
-                <tr>
-                  <td>Proveedor</td>
-                  <td>Almacena información de los proveedores.</td>
-                  <td>ID, nombre, teléfono, dirección.</td>
-                </tr>
-                <tr>
-                  <td>Compra</td>
-                  <td>Registra las compras realizadas a proveedores.</td>
-                  <td>ID, proveedor, fecha, total.</td>
-                </tr>
-                <tr>
-                  <td>Factura</td>
-                  <td>Almacena los datos de las facturas emitidas.</td>
-                  <td>ID, venta, número, fecha, monto.</td>
-                </tr>
-                <tr>
-                  <td>Caja</td>
-                  <td>Controla las aperturas y cierres de caja.</td>
-                  <td>ID, usuario, fecha de apertura, fecha de cierre, saldo.</td>
-                </tr>
-                <tr>
-                  <td>Usuario</td>
-                  <td>Gestiona los accesos al sistema.</td>
-                  <td>ID, nombre, usuario, contraseña, rol.</td>
-                </tr>
-              </tbody>
-            </table>
-            <h3>Organización de la información</h3>
             <p>
-              Las entidades estarán relacionadas entre sí para garantizar
-              la integridad de la información. De esta manera, los pedidos
-              estarán vinculados con sus clientes y productos, las ventas
-              con sus respectivos pagos y las compras con el inventario.
-              Esto permitirá mantener un control organizado de las
-              operaciones de la pastelería.
+              El sistema de gestión de Pastelería Milo contará con una estructura
+              de datos organizada para almacenar y administrar la información
+              de los clientes, productos, pedidos, ventas, pagos, inventario,
+              compras, facturación y caja.
             </p>
+            <p>
+              Cada entidad representa un elemento importante del sistema y contiene
+              los datos necesarios para registrar, consultar y controlar las
+              operaciones del negocio.
+            </p>
+          </div>
+
+          <div class="card diccionario-contenido">
+
+            <div class="diccionario-encabezado">
+              <h2>Diccionario de Datos</h2>
+              <p>
+                A continuación se presentan las entidades principales y los
+                atributos que forman parte de la estructura propuesta del sistema.
+              </p>
+            </div>
+
+            <div class="diccionario-grid">
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>01</span>
+                  <h3>Cliente</h3>
+                </div>
+                <p>Almacena la información de los clientes que realizan compras o pedidos.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, nombre, teléfono, correo.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>02</span>
+                  <h3>Producto</h3>
+                </div>
+                <p>Registra los productos disponibles para la venta en la pastelería.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, nombre, descripción, precio, categoría, estado.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>03</span>
+                  <h3>Pedido</h3>
+                </div>
+                <p>Registra los pedidos realizados por los clientes y su estado de atención.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, cliente, fecha, estado, total.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>04</span>
+                  <h3>Detalle del Pedido</h3>
+                </div>
+                <p>Almacena los productos y las cantidades incluidas en cada pedido.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, pedido, producto, cantidad, subtotal.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>05</span>
+                  <h3>Venta</h3>
+                </div>
+                <p>Registra las ventas realizadas diariamente y el usuario responsable.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, usuario, fecha, total.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>06</span>
+                  <h3>Pago</h3>
+                </div>
+                <p>Almacena la información de los pagos realizados por las ventas o pedidos.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, venta, método de pago, monto, estado.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>07</span>
+                  <h3>Inventario</h3>
+                </div>
+                <p>Controla las cantidades disponibles y el nivel mínimo de existencias de los productos.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, producto, cantidad disponible, stock mínimo.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>08</span>
+                  <h3>Movimiento de Inventario</h3>
+                </div>
+                <p>Registra las entradas y salidas de productos para mantener actualizado el inventario.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, producto, tipo, cantidad, fecha.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>09</span>
+                  <h3>Proveedor</h3>
+                </div>
+                <p>Almacena la información de las personas o empresas que suministran productos.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, nombre, teléfono, dirección.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>10</span>
+                  <h3>Compra</h3>
+                </div>
+                <p>Registra las compras realizadas a los proveedores y sus respectivos importes.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, proveedor, fecha, total.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>11</span>
+                  <h3>Factura</h3>
+                </div>
+                <p>Almacena los datos correspondientes a las facturas emitidas por las ventas.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, venta, número, fecha, monto.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>12</span>
+                  <h3>Caja</h3>
+                </div>
+                <p>Controla las operaciones de apertura y cierre de caja del negocio.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, usuario, fecha de apertura, fecha de cierre, saldo.</p>
+                </div>
+              </article>
+
+              <article class="entidad-card">
+                <div class="entidad-titulo">
+                  <span>13</span>
+                  <h3>Usuario</h3>
+                </div>
+                <p>Gestiona las cuentas y los permisos de acceso de las personas que utilizan el sistema.</p>
+                <div class="atributos">
+                  <strong>Datos principales</strong>
+                  <p>ID, nombre, usuario, contraseña, rol.</p>
+                </div>
+              </article>
+
+            </div>
+
+            <div class="diccionario-organizacion">
+              <h3>Organización de la información</h3>
+              <p>
+                Las entidades estarán relacionadas entre sí mediante identificadores
+                que permitirán mantener la integridad de la información. Los pedidos
+                estarán vinculados con sus clientes y productos; las ventas, con los
+                usuarios y pagos; y las compras, con los proveedores y el inventario.
+                De esta manera, se facilitará el control y la consulta de las
+                operaciones de Pastelería Milo.
+              </p>
+            </div>
+
           </div>
         </section>
 
@@ -600,12 +1231,26 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
           <div class="section-header">
             <h1>Casos de Uso</h1>
           </div>
+
+          <!-- Diagrama de casos de uso de negocio -->
           <div class="card">
-            <h2>Diagrama de Casos de Uso</h2>
+            <h2>Diagrama General de Casos de Uso de Negocio</h2>
             <div class="placeholder-box">
               <img
-                src="img/casos-uso.png"
-                alt="Casos de Uso"
+                src="img/Negocio.jpeg"
+                alt="Diagrama general de casos de uso de negocio"
+                style="max-width: 100%; height: auto; border-radius: 6px"
+              />
+            </div>
+          </div>
+
+          <!-- Diagrama de casos de uso del sistema -->
+          <div class="card">
+            <h2>Diagrama de Casos de Uso del Sistema</h2>
+            <div class="placeholder-box">
+              <img
+                src="img/Sistema.jpeg"
+                alt="Diagrama de casos de uso del sistema"
                 style="max-width: 100%; height: auto; border-radius: 6px"
               />
             </div>
@@ -667,14 +1312,167 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
           </div>
         </section>
 
+
         <!-- Contactos -->
         <section id="sec-contactos" class="doc-section">
+
           <div class="section-header">
             <h1>Contactos</h1>
           </div>
-          <div class="card">
-            <h2>Equipo de Desarrolladores</h2>
-            <p>Pastelería Milo - 2026</p>
+
+          <div class="card contactos-intro">
+            <h2>¡Estamos para atenderte!</h2>
+            <p>
+              Visítanos en nuestras sucursales o comunícate con nosotros
+              para realizar consultas y conocer nuestros productos.
+            </p>
+          </div>
+
+          <!-- INFORMACIÓN DE CONTACTO -->
+          <div class="contactos-grid">
+
+            <!-- CALACOTO -->
+            <div class="card sucursal-card">
+              <div class="sucursal-icono">📍</div>
+              <span class="sucursal-etiqueta">SUCURSAL 1</span>
+              <h2>Calacoto</h2>
+              <p class="sucursal-descripcion">
+                Nuestra ubicación principal en la zona de Calacoto.
+              </p>
+
+              <div class="contacto-dato">
+                <span>📍</span>
+                <p>
+                  Av. Fuerza Naval, entre calles 18 y 19,
+                  Calacoto, La Paz, Bolivia.
+                </p>
+              </div>
+
+              <div class="contacto-dato">
+                <span>☎️</span>
+                <p>2 2795591</p>
+              </div>
+
+              <a href="#" class="contacto-boton">
+                Llamar
+              </a>
+            </div>
+
+            <!-- OBRAJES -->
+            <div class="card sucursal-card">
+              <div class="sucursal-icono">📍</div>
+              <span class="sucursal-etiqueta">SUCURSAL 2</span>
+              <h2>Obrajes</h2>
+              <p class="sucursal-descripcion">
+                Visítanos en nuestra sucursal de la zona de Obrajes.
+              </p>
+
+              <div class="contacto-dato">
+                <span>📍</span>
+                <p>
+                  Av. Hernando Siles, calle 14,
+                  frente al Hipermaxi, La Paz, Bolivia.
+                </p>
+              </div>
+
+              <div class="contacto-dato">
+                <span>📱</span>
+                <p>69838613</p>
+              </div>
+
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener"
+                class="contacto-boton whatsapp"
+              >
+                Contactar por WhatsApp
+              </a>
+            </div>
+
+          </div>
+
+          <!-- REDES SOCIALES -->
+          <div class="card redes-card">
+            <div>
+              <h2>Encuéntranos en Facebook</h2>
+              <p>
+                Síguenos para conocer nuestras novedades, promociones
+                y deliciosos productos.
+              </p>
+            </div>
+
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener"
+              class="contacto-boton facebook"
+            >
+              Visitar Facebook
+            </a>
+          </div>
+
+          <!-- GALERÍA DE IMÁGENES -->
+          <div class="card galeria-card">
+            <div class="galeria-encabezado">
+              <h2>Galería de Pastelería Milo</h2>
+              <p>
+                Conoce algunos de nuestros productos y momentos especiales.
+              </p>
+            </div>
+
+            <div class="carrusel">
+
+              <button class="carrusel-flecha anterior"
+                      type="button"
+                      aria-label="Imagen anterior">
+                &#10094;
+              </button>
+
+              <div class="carrusel-ventana">
+                <div class="carrusel-pista">
+
+                  <div class="carrusel-item">
+                    <img src="img/contacto1.jpeg" alt="">
+                  </div>
+
+                  <div class="carrusel-item">
+                    <img src="img/contacto2.jpeg" alt="">
+                  </div>
+
+                  <div class="carrusel-item">
+                    <img src="img/contacto3.jpeg" alt="">
+                  </div>
+
+                  <div class="carrusel-item">
+                    <img src="img/contacto4.jpeg" alt="">
+                  </div>
+
+                </div>
+              </div>
+
+              <button class="carrusel-flecha siguiente"
+                      type="button"
+                      aria-label="Imagen siguiente">
+                &#10095;
+              </button>
+
+            </div>
+
+            <div class="carrusel-indicadores">
+              <button class="indicador activo" type="button" aria-label="Imagen 1"></button>
+              <button class="indicador" type="button" aria-label="Imagen 2"></button>
+              <button class="indicador" type="button" aria-label="Imagen 3"></button>
+              <button class="indicador" type="button" aria-label="Imagen 4"></button>
+            </div>
+
+          </div>
+
+          <!-- PIE DE CONTACTOS -->
+          <div class="contactos-pie">
+            <h3>Pastelería Milo</h3>
+            <p>Endulzando tus momentos especiales.</p>
+            <span>© 2026 Pastelería Milo</span>
           </div>
         </section>
       </main>
@@ -695,6 +1493,12 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
           style="color: var(--text-dark); line-height: 1.5"
         ></p>
       </div>
+    </div>
+
+    <!-- VISUALIZADOR DE IMÁGENES -->
+    <div id="visorImagen" class="visor-imagen">
+      <span class="cerrar-visor">&times;</span>
+      <img id="imagenGrande" src="" alt="Imagen ampliada">
     </div>
 <!-- Script -->
     <script>
@@ -782,22 +1586,95 @@ El presente informe expone el proceso de análisis y diseño orientado al desarr
         });
       });
 
-      // CARRUSEL DEL MENÚ
+// CARRUSEL DEL MENÚ
       let menuActual = 1;
-      const totalMenus = 2;
+      const totalMenus = 6;
+
       window.cambiarMenu = function (direccion) {
         menuActual += direccion;
+
         if (menuActual > totalMenus) {
           menuActual = 1;
         }
+
         if (menuActual < 1) {
           menuActual = totalMenus;
         }
+
         document.getElementById("imagenMenu").src =
-          "img/menu" + menuActual + ".jpg";
+          "img/menu" + menuActual + ".jpeg";
+
         document.getElementById("contadorMenu").textContent =
           menuActual + " / " + totalMenus;
       };
+
+      // VISUALIZADOR DE IMÁGENES
+      const visor = document.getElementById("visorImagen");
+      const imagenGrande = document.getElementById("imagenGrande");
+      const cerrarVisor = document.querySelector(".cerrar-visor");
+
+      // Abrir imagen al hacer clic
+      document.querySelectorAll(".producto-card img, #imagenMenu").forEach((imagen) => {
+        imagen.addEventListener("click", () => {
+          imagenGrande.src = imagen.src;
+          visor.style.display = "flex";
+        });
+      });
+
+      // Cerrar con la X
+      cerrarVisor.addEventListener("click", () => {
+        visor.style.display = "none";
+      });
+
+      // Cerrar al hacer clic fuera de la fotografía
+      visor.addEventListener("click", (e) => {
+        if (e.target === visor) {
+          visor.style.display = "none";
+        }
+      });
+
+      // Cerrar presionando ESC
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          visor.style.display = "none";
+        }
+      });
+
+
+      // CARRUSEL DE CONTACTOS
+      const pista = document.querySelector(".carrusel-pista");
+      const items = document.querySelectorAll(".carrusel-item");
+      const anterior = document.querySelector(".carrusel-flecha.anterior");
+      const siguiente = document.querySelector(".carrusel-flecha.siguiente");
+      const indicadores = document.querySelectorAll(".indicador");
+
+      if (pista && items.length > 0) {
+        let indiceActual = 0;
+
+        function mostrarImagen(indice) {
+          indiceActual = (indice + items.length) % items.length;
+
+          pista.style.transform = `translateX(-${indiceActual * 100}%)`;
+
+          indicadores.forEach((indicador, i) => {
+            indicador.classList.toggle("activo", i === indiceActual);
+          });
+        }
+
+        siguiente.addEventListener("click", () => {
+          mostrarImagen(indiceActual + 1);
+        });
+
+        anterior.addEventListener("click", () => {
+          mostrarImagen(indiceActual - 1);
+        });
+
+        indicadores.forEach((indicador, i) => {
+          indicador.addEventListener("click", () => {
+            mostrarImagen(i);
+          });
+        });
+      }
     </script>
   </body>
 </html>
