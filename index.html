@@ -1307,9 +1307,10 @@
           <div class="grid-2">
             <div class="card">
               <h2>Exposición Estructurado</h2>
-              <div class="placeholder-box">
-                <p>Inserta tu iframe de YouTube aquí</p>
-              </div>
+              <div class="video-upload-box">
+        <input type="file" id="input-video-est" accept="img/2026-12-07 17-01-15.mp4" onchange="cargarVideo(this, 'player-est')" style="margin-bottom: 10px;">
+        <video id="player-est" controls style="width: 100%; border-radius: 8px; display: none; background: #000;"></video>
+      </div>
             </div>
             <div class="card">
               <h2>Exposición OO</h2>
@@ -1317,6 +1318,7 @@
                 <p>Inserta tu iframe de YouTube aquí</p>
               </div>
             </div>
+
           </div>
         </section>
 
